@@ -1,104 +1,232 @@
 <div align="center">
 
-# 👋 Hi, I'm Aryan Shyam Rathod
+# Hi there 👋 I'm Aryan Rathod
 
-**AI/ML Engineer | Full Stack Developer | Data Analyst**  
-📍 Pune, Maharashtra  
-✉️ aryanrathod791@gmail.com  
+### Python Full-Stack Developer | Django | React | Backend Engineer
 
-🌐 [Portfolio](https://aryan054.vercel.app/)  
-💼 [LinkedIn](https://www.linkedin.com/in/aryan-rathod-546b5124a)  
-🐦 [Twitter](https://x.com/AryanRa77396457)
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Python+Full-Stack+Developer;Django+%7C+React+Developer;Backend+Engineer;REST+API+Developer;Always+Learning+New+Technologies" />
 
----
+<p>
 
-## 🚀 About Me
+<a href="https://github.com/Aryan054">
+<img src="https://komarev.com/ghpvc/?username=Aryan054&label=Profile%20Views&color=0e75b6&style=flat"/>
+</a>
 
-🎓 AI & ML Graduate from Savitribai Phule Pune University  
-💡 Passionate about building intelligent systems and scalable web apps  
-📊 Strong in Data Analysis, Machine Learning & Backend Development  
+<a href="https://github.com/Aryan054?tab=followers">
+<img src="https://img.shields.io/github/followers/Aryan054?label=Followers&style=social"/>
+</a>
 
----
+</p>
 
-## 🛠️ Technical Skills
+<a href="https://aryan054.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=vercel"/>
+</a>
 
-### 👨‍💻 Programming & Backend
-Python • Django • Django REST Framework • SQL  
+<a href="https://www.linkedin.com/in/aryan-rathod-546b5124a">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
 
-### 🌐 Frontend
-HTML • CSS • JavaScript • Next.js • Tailwind CSS  
+<a href="mailto:aryanrathod791@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
 
-### 📊 Data & AI/ML
-Pandas • NumPy • Machine Learning • NLP • Data Visualization  
+<a href="YOUR_RESUME_LINK">
+<img src="https://img.shields.io/badge/Resume-Download-black?style=for-the-badge&logo=adobeacrobatreader"/>
+</a>
 
-### 🗄️ Databases
-PostgreSQL • MySQL • SQLite  
-
----
-
-## 💼 Experience
-
-### Python Developer Intern – Monytics
-- Developed fintech platform (LendPartners)
-- Worked on backend APIs and database handling
-- Improved system performance and reliability  
+</div>
 
 ---
 
-## 🏆 Featured Projects
+# 💫 About Me
 
-### 🌐 Modern Portfolio Website
-- Built with Next.js & Tailwind CSS
-- Fully responsive with smooth animations  
+💻 Python Full-Stack Developer with hands-on experience building production-ready web applications and scalable backend systems.
 
-🔗 https://aryan054.vercel.app/
+🚀 Experienced in developing REST APIs, backend services, authentication systems, and responsive user interfaces using **Python, Django, Django REST Framework, React, JavaScript, and PostgreSQL**.
+
+🎓 Bachelor of Engineering in Artificial Intelligence & Machine Learning (SPPU • 2025)
+
+💼 Internship Experience
+
+- Backend Engineer Intern — **Bynry Inc.**
+- Python Developer Intern — **Monytics**
+- Machine Learning Intern — **YHills**
+
+🌱 Currently Learning
+
+- Advanced React
+- FastAPI
+- Docker
+- AWS
+- Redis
+- Celery
+- System Design
+- Microservices
+
+🎯 Looking for
+
+- Python Full-Stack Developer
+- Backend Engineer
+- Software Engineer
+
+---
+
+# 🛠 Tech Stack
+
+## Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css"/>
+
+</p>
+
+## Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,bootstrap"/>
+
+</p>
+
+## Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=django,fastapi"/>
+
+</p>
+
+## Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite"/>
+
+</p>
+
+## Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux"/>
+
+</p>
+
+---
+
+# 💼 Experience
+
+### Backend Engineer Intern • Bynry
+
+- Developed production REST APIs using Django REST Framework
+- Built backend business logic
+- Worked with PostgreSQL
+- Fixed production issues
+- Collaborated in Agile teams
+
+### Python Developer Intern • Monytics
+
+- Developed backend features using Python
+- Built API integrations
+- Worked on production software
+- Database handling
+
+### Machine Learning Intern • YHills
+
+- Built recommendation system
+- Data preprocessing
+- Model training
+- Model deployment
+
+---
+
+# 🚀 Featured Projects
+
+### 🏥 Doctor Appointment Management System
+
+Python • Django • PostgreSQL • REST APIs
+
+Complete Full Stack Hospital Management System featuring authentication, appointment booking, role management, and PostgreSQL database integration.
 
 ---
 
 ### 🤖 College Admission Chatbot
-- Multilingual chatbot (English, Hindi, Marathi)
-- Reduced manual workload by **40%**
-- Built using NLP & Machine Learning  
 
-🔗 https://github.com/Aryan054/college-chatbot  
+Python • NLP • Machine Learning • Django
 
----
-
-### 📊 Sentiment Analysis System
-- Analyzed social media data using NLP  
-- Classified sentiments with ML models  
+AI-powered chatbot using Natural Language Processing to answer admission-related queries.
 
 ---
 
-### 🛒 Big Mart Sales Analysis
-- Performed data cleaning & visualization  
-- Generated business insights using Python  
+### 🎵 Music Recommendation System
+
+Python • Machine Learning • Scikit-learn
+
+Recommendation engine using collaborative filtering.
 
 ---
 
-## 📊 GitHub Stats
+# 📈 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aryan054&show_icons=true&theme=radical&hide_border=true">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan054&layout=compact&theme=radical&hide_border=true">
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Aryan054&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan054&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Aryan054&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aryan054&theme=tokyo-night"/>
+
+</p>
 
 ---
 
-## 📫 Let's Connect
+# 🏆 GitHub Trophies
 
-<a href="https://www.linkedin.com/in/aryan-rathod-546b5124a">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+<p align="center">
 
-<a href="mailto:aryanrathod791@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
+<img src="https://github-profile-trophy.vercel.app/?username=Aryan054&theme=tokyonight&no-frame=true&margin-w=15"/>
 
-<a href="https://aryan054.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white">
-</a>
+</p>
 
 ---
 
-💡 *"Transforming complex problems into elegant solutions through code and data."*
+# 📌 Featured Repositories
+
+⭐ Doctor Appointment Management System
+
+⭐ College Admission Chatbot
+
+⭐ Music Recommendation System
+
+⭐ Portfolio Website
+
+Pin these four repositories on your GitHub profile.
+
+---
+
+# 📫 Connect With Me
+
+📧 **aryanrathod791@gmail.com**
+
+🌐 **Portfolio:** https://aryan054.vercel.app
+
+💼 **LinkedIn:** https://www.linkedin.com/in/aryan-rathod-546b5124a
+
+---
+
+<div align="center">
+
+### 💡 *"Building scalable web applications and transforming ideas into impactful digital solutions."*
 
 </div>
