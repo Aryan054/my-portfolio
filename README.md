@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Aryan%20Rathod&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Python%20Full-Stack%20Developer%20%7C%20Django%20%7C%20React%20%7C%20Backend%20Engineer&descAlignY=58&descSize=17" alt="Aryan Rathod banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Aryan%20Rathod&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Python%20Full-Stack%20Developer%20%7C%20Django%20%7C%20FastAPI%20%7C%20React%20%7C%20PostgreSQL&descAlignY=58&descSize=17" alt="Aryan Rathod banner" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=800&lines=Python+Full-Stack+Developer;Django+%7C+React+Developer;Backend+Engineer;REST+API+Developer;Always+Learning+New+Technologies" alt="Typing animation of roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=800&lines=Python+Full-Stack+Developer;Django+%7C+DRF+%7C+FastAPI;React+%7C+TypeScript;Backend+Engineer;Available+Immediately" alt="Typing animation of roles" />
 
 <br/>
 
@@ -12,6 +12,7 @@
 <a href="https://github.com/Aryan054?tab=followers">
   <img src="https://img.shields.io/github/followers/Aryan054?label=Followers&style=social" alt="GitHub followers"/>
 </a>
+<img src="https://img.shields.io/badge/Availability-Immediate-brightgreen?style=flat" alt="Available immediately"/>
 
 <br/><br/>
 
@@ -34,15 +35,24 @@
 
 ## 💫 About Me
 
-Python Full-Stack Developer with hands-on experience building production-ready web applications and scalable backend systems. I build REST APIs, backend services, authentication systems and responsive user interfaces with **Python, Django, Django REST Framework, React, JavaScript and PostgreSQL**.
+Python Full-Stack Developer with **6+ months of internship experience** building live software for a B2B SaaS utility platform and an invoice-discounting fintech platform. Strong in **Django, Django REST Framework, FastAPI and PostgreSQL**, with frontends in **React, HTML5, CSS3 and JavaScript**. I built the end-to-end meter selection workflow for SMART360 and shipped two live full-stack applications.
+
+<div align="center">
+
+| 6+ months | 10+ | 50+ | 2 |
+|:---:|:---:|:---:|:---:|
+| internship experience | REST APIs built for a live platform | bugs resolved | live full-stack apps |
+
+</div>
 
 | | |
 |---|---|
-| 🎓 **Education** | Bachelor of Engineering in Artificial Intelligence & Machine Learning — SPPU, 2025 |
-| 💼 **Internships** | Backend Engineer @ Bynry Inc. · Python Developer @ Monytics · Machine Learning @ YHills |
-| 🌱 **Learning** | Advanced React · FastAPI · Docker · AWS · Redis · Celery · System Design · Microservices |
+| 📍 **Location** | Pune, Maharashtra, India |
+| 🎓 **Education** | B.E. in Artificial Intelligence & Machine Learning — Savitribai Phule Pune University (SPPU) |
+| 🗣 **Languages** | English · Hindi · Marathi |
+| 🌱 **Exploring next** | Advanced React · AWS · System Design · Microservices |
 | 🎯 **Looking for** | Python Full-Stack Developer · Backend Engineer · Software Engineer |
-| 📫 **Reach me** | [aryanrathod791@gmail.com](mailto:aryanrathod791@gmail.com) |
+| ✅ **Availability** | Immediate |
 
 ---
 
@@ -50,60 +60,96 @@ Python Full-Stack Developer with hands-on experience building production-ready w
 
 | | |
 |:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,ts,html,css" alt="Languages"/> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,bootstrap" alt="Frontend"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=django,fastapi" alt="Backend"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="Databases"/> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux" alt="Tools"/> |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=python,django,fastapi" alt="Backend icons"/><br/>Django REST Framework · Django ORM · SQLAlchemy · Celery · JWT · Google OAuth · Role-Based Access Control · RESTful API Design · Third-Party API Integration |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap" alt="Frontend icons"/><br/>Fetch API / AJAX · Responsive Design |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,redis,mysql,sqlite" alt="Database icons"/><br/>SQL · pgvector |
+| **AI / ML & NLP** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,pandas,numpy" alt="AI and ML icons"/><br/>Neural Networks · NLP · NLTK · spaCy · Sentence-Transformers · Embeddings · Semantic Search · Cosine Similarity · Resume Parsing · Feature Engineering · SpeechRecognition · gTTS |
+| **Tools & Practices** | <img src="https://skillicons.dev/icons?i=git,docker,postman,linux,vercel" alt="Tools icons"/><br/>CI/CD · Render · Agile · Code Reviews · API Testing · Debugging |
+| **Familiar with** | <img src="https://skillicons.dev/icons?i=flask,mongodb,aws,jenkins" alt="Familiar icons"/><br/>Oracle SQL |
 
 ---
 
 ## 💼 Experience
 
 ### Backend Engineer Intern · Bynry Inc.
-- Developed production REST APIs using Django REST Framework
-- Built backend business logic and worked with PostgreSQL
-- Fixed production issues
-- Collaborated in Agile teams
+**April 2026 – June 2026 · Pune, Maharashtra**
+*SMART360 — AI-enabled, cloud-native utility management SaaS (water, electric, gas)*
+
+- Designed and built the end-to-end **meter selection and assignment workflow** (customer request, detail capture, meter selection, meter assignment), delivered from the second month of the internship
+- Built **10+ scalable REST APIs** with Django REST Framework, Django ORM and PostgreSQL for the live platform
+- Diagnosed and fixed production bugs across new and existing APIs by tracing root causes and shipping clean fixes
 
 ### Python Developer Intern · Monytics
-- Developed backend features using Python
-- Built API integrations and handled database work
-- Worked on production software
+**January 2026 – April 2026 · Pune, Maharashtra**
+*Alternate investment platform for invoice discounting, connecting SMEs with investors*
 
-### Machine Learning Intern · YHills
-- Built a recommendation system
-- Handled data preprocessing, model training and model deployment
+- Built new features across the frontend and backend of the live platform based on business requirements
+- Resolved **50+ bugs** across website, data-processing and backend workflows by tracing root causes and validating fixes
+- Built Python automation and integration workflows that streamlined data handling and improved performance
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏥 Doctor Appointment Management System
-<!-- Add repo link: [View repository](https://github.com/Aryan054/<repo-name>) -->
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+### 🏥 Healthcare Appointment Booking System
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-success?style=flat-square&logo=vercel)](https://healthcare-management-app-iota.vercel.app/)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Google OAuth](https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white)
 
-A full-stack hospital management system with authentication, appointment booking, role management and PostgreSQL database integration.
+- Full-stack platform for patients, doctors and admins with role-based access control and DRF REST APIs
+- Patient profiles, availability-based appointment booking and rescheduling, a ticket-style appointment pass, and map integration that guides patients to the doctor's clinic
+- Doctors create medical records that patients can view and download; status-based notifications (booking, confirmation, completion, new record) and a simulated payment flow
+- Deployed on Vercel
 
-### 🤖 College Admission Chatbot
-<!-- Add repo link: [View repository](https://github.com/Aryan054/<repo-name>) -->
+### 🧠 AI Career Intelligence Platform
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-success?style=flat-square&logo=vercel)](https://ai-career-intelligence-beige.vercel.app/)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+
+- AI-powered recruitment platform with two roles: **candidates** upload PDF/DOCX resumes and get automatic skill extraction, personalized job recommendations with match percentages, and AI explanations of matched skills and gaps; **recruiters** post jobs, view ranked candidate matches and parsed resumes, and download resumes
+- Semantic matching with spaCy and Sentence-Transformers (`all-MiniLM-L6-v2`, 384-dimensional embeddings stored in pgvector), combining skill overlap with cosine similarity to score matches beyond keyword search
+- JWT auth, role-based authorization and Celery/Redis background jobs; hosted on Vercel, Render and Neon
+
+### 🤖 Multimodal College Enquiry Chatbot — *Final Year Project*
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Aryan054/college-chatbot)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-8A2BE2?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat-square)
 
-An AI-powered chatbot that uses Natural Language Processing to answer admission-related queries.
+- Web chatbot for ALARD University, Pune, answering enquiries on programs, admissions, fees, scholarships and placements through English text, English voice and Hindi voice (SpeechRecognition, Google Translate, gTTS)
+- PyTorch feed-forward network trained on NLTK Bag-of-Words features to classify **53 intents**, combined with phrase and keyword matching in a seven-tier hybrid response pipeline
+- Login, session chat history and a personalized dashboard
 
-### 🎵 Music Recommendation System
-<!-- Add repo link: [View repository](https://github.com/Aryan054/<repo-name>) -->
+### 🎵 Music Recommendation System — *Third-Year Project*
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Aryan054/Music-Recommendation-system)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square)
 
-A recommendation engine built on collaborative filtering.
+- Recommender covering preprocessing, feature engineering, model training, evaluation and hyperparameter tuning
+
+---
+
+## 🎓 Education & Certifications
+
+**Savitribai Phule Pune University, Pune** · *December 2021 – June 2025*
+B.E. in Artificial Intelligence and Machine Learning · CGPA 7.24 / 10
+
+| Certification | Provider |
+|:--|:--|
+| Full Stack Development | QSpiders |
+| Python Programming | GUVI |
+| SQL | Infosys Springboard |
+| Machine Learning with Python | YHills |
+| Python Coder | Kaggle |
 
 ---
 
@@ -137,6 +183,7 @@ A recommendation engine built on collaborative filtering.
 📧 **Email:** [aryanrathod791@gmail.com](mailto:aryanrathod791@gmail.com)
 🌐 **Portfolio:** [aryan-rathod-portfolio.vercel.app](https://aryan-rathod-portfolio.vercel.app/)
 💼 **LinkedIn:** [linkedin.com/in/aryan-rathod054](https://www.linkedin.com/in/aryan-rathod054/)
+🐙 **GitHub:** [github.com/Aryan054](https://github.com/Aryan054)
 
 <div align="center">
 
