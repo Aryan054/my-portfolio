@@ -18,11 +18,11 @@
 
 </p>
 
-<a href="https://aryan054.vercel.app">
+<a href="https://aryan-rathod-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=vercel"/>
 </a>
 
-<a href="https://www.linkedin.com/in/aryan-rathod-546b5124a">
+<a href=" https://www.linkedin.com/in/aryan-rathod054/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
@@ -30,7 +30,7 @@
 <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
 </a>
 
-<a href="YOUR_RESUME_LINK">
+<a href="https://drive.google.com/file/d/1FI0YMklu-IRdnEeTHTuxxKCD_0rjlIMF/view?usp=sharing">
 <img src="https://img.shields.io/badge/Resume-Download-black?style=for-the-badge&logo=adobeacrobatreader"/>
 </a>
 
