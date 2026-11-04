@@ -219,9 +219,9 @@ Pin these four repositories on your GitHub profile.
 
 📧 **aryanrathod791@gmail.com**
 
-🌐 **Portfolio:** https://aryan054.vercel.app
+🌐 **Portfolio:** https://aryan-rathod-portfolio.vercel.app/
 
-💼 **LinkedIn:** https://www.linkedin.com/in/aryan-rathod-546b5124a
+💼 **LinkedIn:** https://www.linkedin.com/in/aryan-rathod054/
 
 ---
 
